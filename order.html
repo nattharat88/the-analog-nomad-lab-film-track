@@ -54,30 +54,30 @@
                 <input type="text" id="orderId" placeholder="เช่น 5R6T" required style="margin-bottom: 0; flex: 1;">
                 <button type="button" class="btn-action" style="background: var(--accent-color); color: white; border-radius: 4px; white-space: nowrap;" onclick="generateAndSetOrder()">สุ่มเลขออเดอร์</button>
             </div>
-            <small style="color: #666; font-size: 11px; margin-top: 5px; display: block;">*กรุณาเขียนเลขออเดอร์ที่ได้รับแนบมากับพัสดุด้วยครับ</small>
+            <small style="color: #666; font-size: 11px; margin-top: 5px; display: block;">*กรุณาเขียนเลขออเดอร์ที่ได้รับ แนบมากับพัสดุครับ</small>
         </div>
 
         <div class="form-group">
             <label>ชื่อฟิล์ม (Film Name)</label>
             <div id="filmList">
                 <div class="film-entry">
-                    <input type="text" class="film-name" placeholder="ม้วนที่ 1: ชื่อฟิล์ม" required>
+                    <input type="text" class="film-name" placeholder="ม้วนที่ 1: เช่น kodak gold 200" required>
                 </div>
             </div>
             <button type="button" class="btn-action add-btn" onclick="addFilmField()">+ เพิ่มม้วนฟิล์ม (Add rolls)</button>
         </div>
 
         <div class="form-group">
-            <label>ถ่ายรูปหน้าซอง หรือ ตัวฟิล์ม (Photo of Order No.)</label>
+            <label>ถ่ายรูปพัสดุ หรือ ตัวฟิล์มครับ (ไม่จำเป็น)</label>
             <input type="file" id="filmFile" accept="image/*" capture="camera">
         </div>
 
         <div class="form-group">
             <label>หมายเหตุ (Note, Special Request)</label>
-            <textarea id="note" rows="2" placeholder="กรอก Email สำหรับรับรูป, ช่องทางติดต่อกลับ, เบอร์โทรและที่อยู่ส่งกลับครับ"></textarea>
+            <textarea id="note" rows="2" placeholder="กรอก Email สำหรับรับรูป, IG หรือ Facebook , เบอร์โทรและที่อยู่ส่งกลับครับ"></textarea>
         </div>
 
-        <button type="submit" id="submitBtn">SEND ORDER</button>
+        <button type="submit" id="submitBtn">ส่งออเดอร์</button>
         <a href="index.html" class="track-link-btn">ตรวจสอบสถานะฟิล์ม</a>
     </form>
 
